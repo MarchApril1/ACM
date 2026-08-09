@@ -1,0 +1,24 @@
+markdown 官网教程：https://markdown.com.cn/basic-syntax/
+
+数学公式：https://blog.csdn.net/Darlingqiang/article/details/119620489
+
+生成目录：ctrl + shift + p 记得在最前面空一行，否则目录生成会错误
+
+生成pdf：ctrl + shift + p 打印成html，然后在html中打印
+直接在 ty 中打印
+
+https://blog.csdn.net/hysterisis/article/details/114123131	空格
+\quad
+\qquad
+
+\cdots 打省略号
+
+$C_n^m$
+$A_n^m$
+
+$$\binom{m}{n+m+1}$$
+
+在markdown文件下
+git add .
+git commit -m ""
+git push
